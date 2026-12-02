@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="false"
+        android:label="@string/plugin_app_name"
+        android:supportsRtl="true">
+
+        <provider
+            android:name=".VynlYouTubePluginProvider"
+            android:authorities="com.vynl.plugin.youtube.provider"
+            android:exported="true"
+            android:grantUriPermissions="false">
+            <intent-filter>
+                <action android:name="com.vynl.source.PLUGIN" />
+            </intent-filter>
+
+            <meta-data
+                android:name="vynl.plugin.source_kind"
+                android:value="YOUTUBE" />
+            <meta-data
+                android:name="vynl.plugin.display_name"
+                android:value="YouTube" />
+            <meta-data
+                android:name="vynl.plugin.streaming_only"
+                android:value="true" />
+        </provider>
+    </application>
+
+</manifest>

@@ -1,0 +1,6 @@
+{
+  "name": "Vynl",
+  "description": "Open-source, adless, tracker-free music app for Android built with Kotlin and Jetpack Compose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
